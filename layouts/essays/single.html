@@ -1,0 +1,64 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>{{ .Title }} · {{ site.Title }}</title>
+    <link rel="icon" href="{{ "favicon.svg" | relURL }}" />
+    {{ partial "head.html" . }}
+  </head>
+  <body class="essays-page essay-single">
+    <a class="logo" href="{{ site.Home.RelPermalink }}">
+      {{ partial "logo.html" . }}
+    </a>
+
+    <main class="essays-main">
+      <article class="essay-article">
+        <header class="essay-article-header">
+          <h1>{{ .Title }}</h1>
+          <p class="essay-meta">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 年 1 月 2 日" }}</time>
+            {{ with .Params.author }}<span class="essay-author">{{ . }}</span>{{ end }}
+          </p>
+          {{ with .Params.comment }}
+            <p class="essay-comment">{{ . }}</p>
+          {{ end }}
+        </header>
+
+        {{ if .Content }}
+          <div class="essay-content">
+            {{ .Content }}
+          </div>
+        {{ else }}
+          <p class="essay-pending">文字版待誊录，先看原稿 👇</p>
+        {{ end }}
+
+        {{ with .Params.photos }}
+          <section class="essay-photos">
+            <h2>手写原稿</h2>
+            {{ range . }}
+              {{ with $.Resources.GetMatch . }}
+                {{ $thumb := .Resize "1200x" }}
+                <a href="{{ .RelPermalink }}" class="essay-photo">
+                  <img
+                    src="{{ $thumb.RelPermalink }}"
+                    width="{{ $thumb.Width }}"
+                    height="{{ $thumb.Height }}"
+                    alt="{{ $.Title }} 原稿"
+                    loading="lazy" />
+                </a>
+              {{ else }}
+                <p class="essay-photo-missing">⚠️ 找不到图片：{{ . }}</p>
+              {{ end }}
+            {{ end }}
+          </section>
+        {{ end }}
+      </article>
+
+      <footer class="essays-footer">
+        <a href="{{ "essays/" | relURL }}">← 返回作文集</a>
+      </footer>
+    </main>
+  </body>
+</html>

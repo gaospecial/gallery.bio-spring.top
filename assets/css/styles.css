@@ -26,3 +26,173 @@ body {
   cursor: pointer;
   color: #ffe0c9;
 }
+
+/* ---------- 作文集（/essays/） ---------- */
+
+.essays-nav {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  color: #fff;
+  opacity: 0.8;
+  text-decoration: none;
+  font-size: 1rem;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.essays-nav:hover {
+  color: #ffe0c9;
+  opacity: 1;
+}
+
+.essays-page {
+  background-color: #101010;
+  color: #e8e0d5;
+}
+
+.essays-main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 5rem 1.25rem 4rem;
+}
+
+.essays-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+  color: #fff;
+}
+
+.essays-count {
+  color: #8a8578;
+  margin: 0 0 2rem;
+}
+
+.essays-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.essay-item {
+  border-top: 1px solid #2a2a2a;
+}
+
+.essay-link {
+  display: block;
+  padding: 1rem 0.25rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.essay-link:hover {
+  background: #181818;
+}
+
+.essay-link:hover .essay-title {
+  color: #ffe0c9;
+}
+
+.essay-title {
+  display: block;
+  font-size: 1.15rem;
+  color: #f5efe4;
+}
+
+.essay-meta {
+  display: block;
+  margin-top: 0.3rem;
+  color: #8a8578;
+  font-size: 0.9rem;
+}
+
+.essay-author {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.5rem;
+  border: 1px solid #4a4438;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: #d8c9a8;
+}
+
+.essay-comment {
+  display: block;
+  margin-top: 0.35rem;
+  color: #b0a890;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* 文章页 */
+
+.essay-article-header h1 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+  color: #fff;
+}
+
+.essay-article-header .essay-comment {
+  font-size: 1rem;
+  margin: 0.5rem 0 0;
+}
+
+.essay-content {
+  margin-top: 2rem;
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.essay-content p {
+  margin: 0 0 1.2em;
+}
+
+.essay-pending {
+  margin-top: 2rem;
+  color: #8a8578;
+}
+
+.essay-photos {
+  margin-top: 3rem;
+  border-top: 1px solid #2a2a2a;
+  padding-top: 1.5rem;
+}
+
+.essay-photos h2 {
+  font-size: 1.1rem;
+  color: #b0a890;
+  font-weight: 500;
+  margin: 0 0 1rem;
+}
+
+.essay-photo {
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.essay-photo img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.essay-photo-missing {
+  color: #c96;
+}
+
+.essays-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2a2a2a;
+}
+
+.essays-footer a {
+  color: #8a8578;
+  text-decoration: none;
+}
+
+.essays-footer a:hover {
+  color: #ffe0c9;
+}

@@ -1,0 +1,44 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>{{ .Title }} · {{ site.Title }}</title>
+    <link rel="icon" href="{{ "favicon.svg" | relURL }}" />
+    {{ partial "head.html" . }}
+  </head>
+  <body class="essays-page">
+    <a class="logo" href="{{ site.Home.RelPermalink }}">
+      {{ partial "logo.html" . }}
+    </a>
+
+    <main class="essays-main">
+      <header class="essays-header">
+        <h1>{{ .Title }}</h1>
+        <p class="essays-count">共 {{ len .Pages }} 篇</p>
+      </header>
+
+      <ul class="essays-list">
+        {{ range .Pages.ByDate.Reverse }}
+          <li class="essay-item">
+            <a class="essay-link" href="{{ .RelPermalink }}">
+              <span class="essay-title">{{ .Title }}</span>
+              <span class="essay-meta">
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 年 1 月 2 日" }}</time>
+                {{ with .Params.author }}<span class="essay-author">{{ . }}</span>{{ end }}
+              </span>
+              {{ with .Params.comment }}
+                <span class="essay-comment">{{ . }}</span>
+              {{ end }}
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+
+      <footer class="essays-footer">
+        <a href="{{ site.Home.RelPermalink }}">← 返回画廊</a>
+      </footer>
+    </main>
+  </body>
+</html>

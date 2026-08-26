@@ -1,6 +1,8 @@
 baseURL      = "https://gallery.bio-spring.top/"
 title        = "左左和右右的画廊"
-disableKinds = ["section", "taxonomy", "term"]
+disableKinds = ["taxonomy", "term"]
+# 画廊有 300+ 张图片，冷缓存首次构建时 init partial 会超过默认 30s 超时。
+timeout      = "10m"
 
 [params]
     # Set to enable Plausible Analytics.

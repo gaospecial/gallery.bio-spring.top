@@ -1,5 +1,6 @@
 ---
 title: "夜空中的孔明灯"
+slug: "kong-ming-deng"
 date: 2026-08-23
 author: "左左"
 comment: "8月23日去襄阳古城游玩放飞孔明灯的故事"

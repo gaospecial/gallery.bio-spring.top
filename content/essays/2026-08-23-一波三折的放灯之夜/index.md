@@ -1,5 +1,6 @@
 ---
 title: "一波三折的放灯之夜"
+slug: "fang-deng-zhi-ye"
 date: 2026-08-23
 author: "右右"
 comment: "8月23日去襄阳古城游玩放飞孔明灯的故事"

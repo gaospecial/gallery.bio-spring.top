@@ -1,5 +1,6 @@
 ---
 title: "呀！理发！"
+slug: "ya-li-fa"
 date: 2025-07-26
 author: "左左"
 comment: "一次提心吊胆的理发'冒险'"

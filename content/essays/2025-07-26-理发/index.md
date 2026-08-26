@@ -1,5 +1,6 @@
 ---
 title: "理发"
+slug: "li-fa"
 date: 2025-07-26
 author: "右右"
 comment: "同一次理发，另一位主角的'噩梦'实录"

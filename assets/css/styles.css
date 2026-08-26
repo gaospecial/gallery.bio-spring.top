@@ -25,7 +25,7 @@ body {
   filter: drop-shadow(1px 1px 3px rgba(0, 0, 0, 0.85));
 }
 
-.gd-modal-loaded .logo {
+.gd-modal-loaded .site-header {
   display: none;
 }
 
@@ -34,13 +34,36 @@ body {
   color: #ffe0c9;
 }
 
-/* ---------- 作文集（/essays/） ---------- */
+/* ---------- 统一页头 ---------- */
 
-.essays-nav {
-  position: fixed;
-  top: 1rem;
-  right: 1rem;
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1.25rem 0.5rem;
+  position: relative;
   z-index: 2;
+}
+
+/* 画廊首页：画廊 JS 用 transform 从 body 顶部绝对布局，
+   用 border-top 把画推下去，页头固定在上方的深色条区域 */
+#gallerydeluxe {
+  border-top: 3.6rem solid #101010;
+}
+
+#gallerydeluxe .site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #101010;
+}
+
+.site-header .logo {
+  position: static;
+}
+
+.header-nav {
   color: #fff;
   opacity: 0.8;
   text-decoration: none;
@@ -48,10 +71,12 @@ body {
   text-shadow: 1px 1px 2px #000;
 }
 
-.essays-nav:hover {
+.header-nav:hover {
   color: #ffe0c9;
   opacity: 1;
 }
+
+/* ---------- 作文集（/essays/） ---------- */
 
 .essays-page {
   background-color: #101010;
@@ -61,7 +86,7 @@ body {
 .essays-main {
   max-width: 46rem;
   margin: 0 auto;
-  padding: 5rem 1.25rem 4rem;
+  padding: 2rem 1.25rem 4rem;
 }
 
 .essays-header h1 {
@@ -154,6 +179,35 @@ body {
 .essay-content p {
   margin: 0 0 1.2em;
   text-indent: 2em;
+}
+
+/* 诗歌体裁：诗行不缩进（{{< poem >}} shortcode） */
+.essay-content .poem p {
+  text-indent: 0;
+  margin: 0 0 0.6em;
+}
+
+/* 上一篇 / 下一篇导航 */
+.essay-nav {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.essay-nav a {
+  color: #b0a890;
+  text-decoration: none;
+  max-width: 48%;
+}
+
+.essay-nav a:hover {
+  color: #ffe0c9;
+}
+
+.essay-nav .essay-nav-newer {
+  margin-left: auto;
+  text-align: right;
 }
 
 .essay-pending {

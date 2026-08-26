@@ -9,9 +9,7 @@
     {{ partial "head.html" . }}
   </head>
   <body class="essays-page">
-    <a class="logo" href="{{ site.Home.RelPermalink }}">
-      {{ partial "logo.html" . }}
-    </a>
+    {{ partial "site-header.html" (dict "ctx" . "nav" "gallery") }}
 
     <main class="essays-main">
       <header class="essays-header">

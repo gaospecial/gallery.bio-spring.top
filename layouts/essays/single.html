@@ -9,9 +9,7 @@
     {{ partial "head.html" . }}
   </head>
   <body class="essays-page essay-single">
-    <a class="logo" href="{{ site.Home.RelPermalink }}">
-      {{ partial "logo.html" . }}
-    </a>
+    {{ partial "site-header.html" (dict "ctx" . "nav" "gallery") }}
 
     <main class="essays-main">
       <article class="essay-article">
@@ -55,6 +53,15 @@
           </section>
         {{ end }}
       </article>
+
+      <nav class="essay-nav">
+        {{ with .Prev }}
+          <a class="essay-nav-older" href="{{ .RelPermalink }}">← 上一篇：{{ .Title }}</a>
+        {{ end }}
+        {{ with .Next }}
+          <a class="essay-nav-newer" href="{{ .RelPermalink }}">下一篇：{{ .Title }} →</a>
+        {{ end }}
+      </nav>
 
       <footer class="essays-footer">
         <a href="{{ "essays/" | relURL }}">← 返回作文集</a>

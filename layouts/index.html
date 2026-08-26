@@ -11,11 +11,6 @@
     {{ partial "head.html" . }}
   </head>
 
-  <a class="logo" href="{{ site.Home.RelPermalink }}">
-    {{ partial "logo.html" . }}
-  </a>
-  <a class="essays-nav" href="{{ "essays/" | relURL }}">作文集 →</a>
-
   {{/* init.hmlt takes either a slice of .images or a .sourcePath that points to a bundle with images.
     An .id will be calculated if not provided. This will be used to create the URL to the data file.
   */}}
@@ -27,6 +22,7 @@
     and a valid data url.
   */}}
   <body id="gallerydeluxe" data-gd-image-data-url="{{ $gallery.imageDataUrl }}">
+    {{ partial "site-header.html" (dict "ctx" . "nav" "essays") }}
     <div id="gd-modal" class="gd-modal">
       <span id="gd-modal-close" class="gd-modal-close">&times;</span>
       {{ if $params.enable_exif }}

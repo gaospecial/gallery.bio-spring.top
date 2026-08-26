@@ -1,0 +1,11 @@
+{{/* 统一页头：logo + 跨区导航。调用：{{ partial "site-header.html" (dict "ctx" . "nav" "essays"|"gallery") }} */}}
+<header class="site-header">
+  <a class="logo" href="{{ site.Home.RelPermalink }}">
+    {{ partial "logo.html" .ctx }}
+  </a>
+  {{ if eq .nav "essays" }}
+    <a class="header-nav" href="{{ "essays/" | relURL }}">作文集 →</a>
+  {{ else }}
+    <a class="header-nav" href="{{ site.Home.RelPermalink }}">画廊 →</a>
+  {{ end }}
+</header>

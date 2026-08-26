@@ -18,6 +18,13 @@ body {
   text-shadow: 2px 2px;
 }
 
+.logo img {
+  height: 2rem;
+  width: auto;
+  display: block;
+  filter: drop-shadow(1px 1px 3px rgba(0, 0, 0, 0.85));
+}
+
 .gd-modal-loaded .logo {
   display: none;
 }

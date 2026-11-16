@@ -1,6 +1,6 @@
 ---
-title: "筷子的两根"
-slug: "kuai-zi-de-liang-gen"
+title: "原来我们这么有默契"
+slug: "yuan-lai-wo-men-zhe-me-you-mo-qi"
 date: 2026-11-08
 author: "右右"
 comment: "被频繁认错的兄弟俩，从想分班到重新看见彼此"
